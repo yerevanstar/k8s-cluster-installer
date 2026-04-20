@@ -5,10 +5,10 @@ prometheus:
 
   prometheusSpec:
     externalLabels:
-      cluster: Ali   # اسم cluster
+      cluster: cluster3   # اسم cluster
 
     nodeSelector:
-      kubernetes.io/hostname: ip-172-26-1-249
+      kubernetes.io/hostname: node01-c3
 
     resources:
       requests:
