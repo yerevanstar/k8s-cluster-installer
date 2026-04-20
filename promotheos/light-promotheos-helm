@@ -1,0 +1,4 @@
+helm install monitoring-light prometheus-community/kube-prometheus-stack \
+  -n monitoring \
+  --create-namespace \
+  -f promotheos-value.yaml
