@@ -1,0 +1,33 @@
+prometheus:
+  service:
+    type: NodePort
+    nodePort: 30090   # می‌تونی تغییر بدی
+
+  prometheusSpec:
+    externalLabels:
+      cluster: Ali   # اسم cluster
+
+    nodeSelector:
+      kubernetes.io/hostname: ip-172-26-1-249
+
+    resources:
+      requests:
+        cpu: 100m
+        memory: 200Mi
+      limits:
+        cpu: 300m
+        memory: 400Mi
+
+    retention: 2d   # سبک‌تر (پیش‌فرض خیلی بیشتره)
+
+grafana:
+  enabled: false
+
+alertmanager:
+  enabled: false
+
+kube-state-metrics:
+  enabled: false
+
+nodeExporter:
+  enabled: false
