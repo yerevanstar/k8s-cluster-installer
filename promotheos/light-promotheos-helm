@@ -1,3 +1,4 @@
+#/bin/bash
 helm install monitoring-light prometheus-community/kube-prometheus-stack \
   -n monitoring \
   --create-namespace \

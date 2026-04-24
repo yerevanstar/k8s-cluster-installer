@@ -5,7 +5,7 @@ prometheus:
 
   prometheusSpec:
     externalLabels:
-      cluster: cluster3   # اسم cluster
+      cluster: c3   # اسم cluster
 
     nodeSelector:
       kubernetes.io/hostname: node01-c3
